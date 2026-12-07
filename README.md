@@ -24,4 +24,5 @@ les idées :
 -  utilisation de malloc/free lors de la multiplication de grille
 -  utilisation des structures pour les joueurs et pour les point et croix qui sont des coordonnées
 -  programmer une gravité car c'est une chute des pions
--  
+
+# Le fichier doit être un putain d'éxecutable .exe
