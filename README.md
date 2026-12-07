@@ -21,4 +21,7 @@ les idées :
     -  7*6 soit 42 cases
     -  donc on peut faire des multiples afin d'avoir une grille plus grande au besoin
 -  Grille reconnaissable avec des coordonnées soit en "battleship", soit en ascii,
+-  utilisation de malloc/free lors de la multiplication de grille
+-  utilisation des structures pour les joueurs et pour les point et croix qui sont des coordonnées
+-  programmer une gravité car c'est une chute des pions
 -  
