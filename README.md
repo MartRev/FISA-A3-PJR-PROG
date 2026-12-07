@@ -13,3 +13,12 @@ Dépôt et soutenance :
 <img width="965" height="512" alt="image" src="https://github.com/user-attachments/assets/22161959-6305-41c2-82bd-1c173c122d9c" />
 
 projet à imaginer : un jeu de puissance 4 avec peut-être une grille modulable
+
+les idées :
+-  Prise en compte du joueur 1 et 2 :
+    -  Prise en compte du nom, du score (victoires défaites)
+- Grille de puissance 4 :
+    -  7*6 soit 42 cases
+    -  donc on peut faire des multiples afin d'avoir une grille plus grande au besoin
+-  Grille reconnaissable avec des coordonnées soit en "battleship", soit en ascii,
+-  
